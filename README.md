@@ -56,7 +56,8 @@ Wyrmhole/
 │   ├── DiscoveryView.swift     # Browse and advertise UI
 │   ├── PortalView.swift        # Full-screen video portal
 │   └── Effects/
-│       ├── PortalEffectView.swift      # Particle emitter iris animation
+│       ├── PortalEffectView.swift      # Fire particle iris animation
+│       ├── WormholeEffectView.swift    # Wormhole distortion effect
 │       └── PortalTransitionView.swift  # Orchestrates open/close transitions
 └── Services/
     ├── BonjourService.swift    # Network discovery via Bonjour
@@ -70,7 +71,7 @@ Wyrmhole/
 - **Signaling**: WebRTC offer/answer and ICE candidates are exchanged over a direct TCP connection established via Bonjour. Connections use WiFi for reliability across iOS versions.
 - **Media**: WebRTC handles video/audio capture, encoding, and low-latency peer-to-peer streaming
 - **Reconnection**: Automatic reconnect with exponential backoff if the connection drops
-- **Portal Effect**: Animated iris transition with particle effects when connecting and disconnecting
+- **Portal Effect**: Animated iris transition when connecting and disconnecting (wormhole glow effect by default, fire particles available)
 
 ## Permissions
 

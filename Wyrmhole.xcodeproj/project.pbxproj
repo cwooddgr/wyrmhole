@@ -15,6 +15,7 @@
 		B68079818D6ECEB3F28F4EDD /* WyrmholeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 446BF8427B0FACCDDC3C8B5D /* WyrmholeApp.swift */; };
 		B8795D58D3028BF624D77E59 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81A3F2F7F9B91DE61A15A27D /* ContentView.swift */; };
 		BD498F364FC6173CEF827E4E /* PortalEffectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EABDC6D3402703A4DFFE022F /* PortalEffectView.swift */; };
+		CE5A1FB3AAFA6C11B1C79A0E /* WormholeEffectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56986D3D6DD80BB0681AE654 /* WormholeEffectView.swift */; };
 		D124CFFF3F7C0AF73F96B91D /* ConnectionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35C077F49DDA74192ED831DA /* ConnectionManager.swift */; };
 		D43435F1FC666DEE7B0A61D8 /* PortalTransitionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFD85EBD2B32A9934C36AA88 /* PortalTransitionView.swift */; };
 		DA6BA92BCC4C60901C4B9F2B /* OrientationAwareCapturer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B42CED887121BD2DD22F59D3 /* OrientationAwareCapturer.swift */; };
@@ -29,6 +30,7 @@
 		42DB811AC8460629442A0F4E /* PortalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalView.swift; sourceTree = "<group>"; };
 		446BF8427B0FACCDDC3C8B5D /* WyrmholeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WyrmholeApp.swift; sourceTree = "<group>"; };
 		4DB374073B87FA4EB80EAB1F /* Peer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Peer.swift; sourceTree = "<group>"; };
+		56986D3D6DD80BB0681AE654 /* WormholeEffectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WormholeEffectView.swift; sourceTree = "<group>"; };
 		5EDECF2CD11E8AB4F18F349D /* BonjourService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonjourService.swift; sourceTree = "<group>"; };
 		81A3F2F7F9B91DE61A15A27D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		8DCE36BBA86928129CF15E0E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -76,6 +78,7 @@
 			children = (
 				EABDC6D3402703A4DFFE022F /* PortalEffectView.swift */,
 				CFD85EBD2B32A9934C36AA88 /* PortalTransitionView.swift */,
+				56986D3D6DD80BB0681AE654 /* WormholeEffectView.swift */,
 			);
 			path = Effects;
 			sourceTree = "<group>";
@@ -205,6 +208,7 @@
 				D43435F1FC666DEE7B0A61D8 /* PortalTransitionView.swift in Sources */,
 				DFBA160CA6347B69C8A2E704 /* PortalView.swift in Sources */,
 				816C204F9A45BADF6D19B190 /* WebRTCService.swift in Sources */,
+				CE5A1FB3AAFA6C11B1C79A0E /* WormholeEffectView.swift in Sources */,
 				B68079818D6ECEB3F28F4EDD /* WyrmholeApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -343,14 +347,14 @@
 				CODE_SIGN_ENTITLEMENTS = Wyrmhole/Wyrmhole.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = B2LPLN73D4;
+				DEVELOPMENT_TEAM = 2CTUXD4C44;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = Wyrmhole/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.wyrmhole.app;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dgrlabs.wyrmhole.app;
 				PRODUCT_NAME = Wyrmhole;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -365,14 +369,14 @@
 				CODE_SIGN_ENTITLEMENTS = Wyrmhole/Wyrmhole.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = B2LPLN73D4;
+				DEVELOPMENT_TEAM = 2CTUXD4C44;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = Wyrmhole/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.wyrmhole.app;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dgrlabs.wyrmhole.app;
 				PRODUCT_NAME = Wyrmhole;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";

@@ -22,7 +22,7 @@ xcodebuild -project Wyrmhole.xcodeproj -scheme Wyrmhole -destination 'generic/pl
 - **WebRTCService.swift** - WebRTC peer connection, video/audio capture and streaming
 - **OrientationAwareCapturer.swift** - Custom video capturer using interface orientation (fixes iOS 16)
 - **Views/** - SwiftUI views (ContentView, DiscoveryView, PortalView)
-- **Views/Effects/** - Portal transition effect using CAEmitterLayer particles
+- **Views/Effects/** - Portal transition effects (fire particles, wormhole distortion)
 
 ## Key Technical Details
 
@@ -68,12 +68,24 @@ Messages are length-prefixed JSON over TCP:
 - When receiving `disconnect` message during `.connecting`, complete disconnect immediately
 - Handle `.cancelled` connection state to clean up when peer cancels
 
-### Portal Transition Effect
-- Uses CAEmitterLayer with CADisplayLink for frame-by-frame animation (CABasicAnimation doesn't work for emitterSize)
-- Iris effect uses CAShapeLayer with `fillRule = .evenOdd` to create a circular hole in a black layer
-- Particle birth rate scales dynamically with radius to maintain edge coverage as circumference grows
+### Portal Transition Effects
+Two effect types available, selectable via `PortalEffectType` enum in `PortalTransitionView.swift`:
+
+**Fire Effect (`.fire`)** - Original particle-based effect:
+- Uses CAEmitterLayer with CADisplayLink for frame-by-frame animation
+- Particle birth rate scales dynamically with radius to maintain edge coverage
+
+**Wormhole Effect (`.wormhole`)** - Layered visual distortion effect (default):
+- Pre-shimmer pulse (0-100ms) at center before iris opens
+- Glow rings: cyan outer (20pt, shadow blur) + white core (4pt)
+- Chromatic aberration: blue ring at radius-3pt, red ring at radius+3pt
+- All layers animate together with the iris
+
+**Common to both effects:**
+- Iris uses CAShapeLayer with `fillRule = .evenOdd` to create a circular hole in a black layer
 - Animation deferred until layoutSubviews provides valid bounds to ensure correct centering
 - ConnectionManager.portalTransitionState coordinates animation timing with disconnect flow
+- Effect layers fade out at 85% progress
 
 ## Testing
 
