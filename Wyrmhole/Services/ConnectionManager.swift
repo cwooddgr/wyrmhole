@@ -163,7 +163,7 @@ final class ConnectionManager: ObservableObject {
 
         // Handle incoming connections
         bonjourService.onIncomingConnection = { [weak self] connection in
-            Task { @MainActor in
+            DispatchQueue.main.async {
                 self?.handleIncomingConnection(connection)
             }
         }
